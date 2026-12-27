@@ -83,3 +83,10 @@ Support files: `corridor.data.ts`, `gallery-reel.data.ts`, `block-shell.tsx`, `_
 
 - `scripts/check-hero.mjs`: opens a hero in Edge or Chrome, measures it at 1440×900 and 375×812 and saves pictures, about 30 seconds. Tried on Windows with Edge only.
 - `evals/`: three trial requests with their pass criteria.
+
+## Packages for other assistants
+
+- `scripts/build-packages.mjs` builds `dist/`: `hero-craft-gemini.zip`, `hero-craft-chatgpt.zip` (plugin), `hero-craft-full.zip`. Run it after every change.
+- `apps/instructions.md`: the shorter instructions the two app packages use, because a chat cannot run Node or open a browser.
+- `apps/chatgpt-plugin.json`: plugin manifest. `agents/openai.yaml`: name shown in Codex.
+- Built from the official upload rules read on 27 December 2026; not yet tried inside Gemini or ChatGPT.

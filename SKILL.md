@@ -9,6 +9,8 @@ One screen, one claim, one strong idea. A hero succeeds when a stranger can say 
 
 Write to the user in their language, and write the page's copy in the page's language.
 
+Paths here are relative to this skill's folder, not to the user's project.
+
 ## 1. Read first
 
 Open the project: framework, colours, typefaces, existing components, real pictures and copy. Keep what the brand already has. When something essential is missing (what is offered, to whom, the one action), ask once and briefly; assume the rest and say so.
@@ -69,3 +71,5 @@ Read the two or three files the decision needs, not all of them. In React with T
 ## 4. Check, then report
 
 Run `node scripts/check-hero.mjs <index.html or address> <folder for pictures> "<selector of the main action>"`: it opens the page in Edge or Chrome, measures and takes the pictures in about 30 seconds, so there is no need to write a script for that. Then go through `review/references/hero-check.md`. Look at the screenshots yourself and repair what they show before saying it is done. Report what was built, what was measured and what was not tested.
+
+Without Node or a browser (a chat app, a closed sandbox), go through `review/references/hero-check.md` by reading the code, say that nothing was opened or measured, and ask for a screenshot at desktop and phone width.

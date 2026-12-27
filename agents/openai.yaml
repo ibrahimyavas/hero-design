@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hero Craft"
+  short_description: "Design, build and repair the first screen of a website"
+  default_prompt: "Use $hero-craft to design the hero of this site."

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hero-craft",
+  "version": "1.0.0",
+  "description": "Designs, builds and repairs the first screen (hero) of a website.",
+  "author": { "name": "İbrahim Yavaş", "url": "https://github.com/ibrahimyavas" },
+  "homepage": "https://github.com/ibrahimyavas/hero-design",
+  "repository": "https://github.com/ibrahimyavas/hero-design",
+  "license": "MIT",
+  "keywords": ["hero", "landing page", "web design", "animation"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Hero Craft",
+        "shortDescription": "Design and repair website heroes",
+        "longDescription": "Finds a direction, picks one of eight layouts, builds the first screen as a finished page and checks it before delivery. Knows Turkish typography.",
+        "developerName": "İbrahim Yavaş",
+        "category": "Design",
+        "websiteURL": "https://github.com/ibrahimyavas/hero-design",
+        "defaultPrompt": ["Design the hero of a nine-room stone hotel in Urla.", "Here is my landing page. Repair its first screen."]
+      }
+    }
+  }
+}
