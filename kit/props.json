@@ -1,0 +1,3954 @@
+{
+ "ui/badge": [
+  {
+   "export": "Badge",
+   "props": [
+    {
+     "name": "dot",
+     "required": false,
+     "kind": "boolean",
+     "doc": "Small leading status dot in the current text color."
+    },
+    {
+     "name": "pulse",
+     "required": false,
+     "kind": "boolean",
+     "doc": "Pulse the dot, for live states."
+    },
+    {
+     "name": "icon",
+     "required": false,
+     "kind": "node",
+     "doc": "Leading icon."
+    },
+    {
+     "name": "onRemove",
+     "required": false,
+     "kind": "function",
+     "doc": "Shows a remove button that calls this."
+    },
+    {
+     "name": "tone",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "neutral",
+      "info",
+      "success",
+      "warning",
+      "red",
+      "blue",
+      "green",
+      "yellow",
+      "violet",
+      "accent",
+      "solid",
+      "outline",
+      "danger",
+      "brand",
+      "purple"
+     ]
+    },
+    {
+     "name": "size",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    {
+     "name": "casing",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "upper",
+      "normal"
+     ],
+     "doc": "\"upper\" is the editorial default; use \"normal\" for longer labels."
+    },
+    {
+     "name": "shape",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "pill",
+      "square"
+     ]
+    }
+   ]
+  }
+ ],
+ "ui/button": [
+  {
+   "export": "Button",
+   "props": [
+    {
+     "name": "asChild",
+     "required": false,
+     "kind": "boolean",
+     "default": "false",
+     "doc": "Render the child element (e.g. an <a>) with button styles."
+    },
+    {
+     "name": "loading",
+     "required": false,
+     "kind": "boolean",
+     "default": "false",
+     "doc": "Shows a spinner and disables the button."
+    },
+    {
+     "name": "leftIcon",
+     "required": false,
+     "kind": "node",
+     "doc": "Icon before the label (hidden while loading)."
+    },
+    {
+     "name": "rightIcon",
+     "required": false,
+     "kind": "node",
+     "doc": "Icon after the label."
+    },
+    {
+     "name": "size",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "icon",
+      "xs",
+      "sm",
+      "md",
+      "lg",
+      "xl",
+      "icon-sm",
+      "icon-lg"
+     ]
+    },
+    {
+     "name": "shape",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "pill",
+      "square",
+      "default"
+     ],
+     "doc": "Corner shape, independent of the theme's radius."
+    },
+    {
+     "name": "variant",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "link",
+      "outline",
+      "danger",
+      "primary",
+      "secondary",
+      "soft",
+      "ghost",
+      "destructive",
+      "gradient"
+     ]
+    },
+    {
+     "name": "block",
+     "required": false,
+     "kind": "boolean",
+     "doc": "Stretch to the container's width."
+    }
+   ]
+  }
+ ],
+ "ui/card": [
+  {
+   "export": "Card",
+   "props": [
+    {
+     "name": "interactive",
+     "required": false,
+     "kind": "boolean",
+     "doc": "Adds the soft lift on hover. Use for clickable cards."
+    },
+    {
+     "name": "variant",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "flat",
+      "muted",
+      "default",
+      "glass",
+      "elevated",
+      "dashed"
+     ]
+    }
+   ]
+  },
+  {
+   "export": "CardHeader",
+   "props": [
+    {
+     "name": "variant",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "stack",
+      "bar"
+     ],
+     "default": "\"stack\"",
+     "doc": "\"stack\": title over description (default). \"bar\": one row with a bottom border, for dashboards."
+    },
+    {
+     "name": "collapsible",
+     "required": false,
+     "kind": "boolean",
+     "doc": "Clicking the header toggles the card. Pair with isCollapsed on CardBody/CardFooter."
+    },
+    {
+     "name": "isCollapsed",
+     "required": false,
+     "kind": "boolean"
+    },
+    {
+     "name": "onToggleCollapse",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "badgeContent",
+     "required": false,
+     "kind": "node",
+     "doc": "Shown at the right end of the header, e.g. a badge or a menu."
+    }
+   ]
+  },
+  {
+   "export": "CardTitle",
+   "props": []
+  },
+  {
+   "export": "CardDescription",
+   "props": []
+  },
+  {
+   "export": "CardBody",
+   "props": [
+    {
+     "name": "isCollapsed",
+     "required": false,
+     "kind": "boolean",
+     "doc": "Hide this section (collapsible cards)."
+    }
+   ]
+  },
+  {
+   "export": "CardContent",
+   "props": [
+    {
+     "name": "isCollapsed",
+     "required": false,
+     "kind": "boolean",
+     "doc": "Hide this section (collapsible cards)."
+    }
+   ]
+  },
+  {
+   "export": "CardFooter",
+   "props": [
+    {
+     "name": "isCollapsed",
+     "required": false,
+     "kind": "boolean",
+     "doc": "Hide this section (collapsible cards)."
+    }
+   ]
+  }
+ ],
+ "ui/command": [
+  {
+   "export": "CommandShortcut",
+   "props": []
+  },
+  {
+   "export": "CommandDialog",
+   "props": [
+    {
+     "name": "title",
+     "required": false,
+     "kind": "string",
+     "default": "\"Command palette\""
+    },
+    {
+     "name": "description",
+     "required": false,
+     "kind": "string",
+     "default": "\"Search for a page or an action\""
+    },
+    {
+     "name": "commandProps",
+     "required": false,
+     "kind": "node",
+     "doc": "Props for the inner Command, e.g. a custom filter."
+    },
+    {
+     "name": "children",
+     "required": true,
+     "kind": "node"
+    }
+   ]
+  },
+  {
+   "export": "Command",
+   "props": []
+  },
+  {
+   "export": "CommandInput",
+   "props": []
+  },
+  {
+   "export": "CommandList",
+   "props": []
+  },
+  {
+   "export": "CommandEmpty",
+   "props": []
+  },
+  {
+   "export": "CommandGroup",
+   "props": []
+  },
+  {
+   "export": "CommandSeparator",
+   "props": []
+  },
+  {
+   "export": "CommandItem",
+   "props": []
+  }
+ ],
+ "ui/dialog": [
+  {
+   "export": "DialogHeader",
+   "props": []
+  },
+  {
+   "export": "DialogBody",
+   "props": []
+  },
+  {
+   "export": "DialogFooter",
+   "props": []
+  },
+  {
+   "export": "Modal",
+   "props": [
+    {
+     "name": "open",
+     "required": false,
+     "kind": "boolean"
+    },
+    {
+     "name": "onOpenChange",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "isOpen",
+     "required": false,
+     "kind": "boolean",
+     "doc": "Alias of `open`."
+    },
+    {
+     "name": "onClose",
+     "required": false,
+     "kind": "function",
+     "doc": "Called when the dialog asks to close (alias style of onOpenChange)."
+    },
+    {
+     "name": "title",
+     "required": false,
+     "kind": "node"
+    },
+    {
+     "name": "description",
+     "required": false,
+     "kind": "node"
+    },
+    {
+     "name": "footer",
+     "required": false,
+     "kind": "node",
+     "doc": "Buttons along the bottom."
+    },
+    {
+     "name": "size",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "sm",
+      "md",
+      "lg",
+      "xl",
+      "full"
+     ]
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string"
+    },
+    {
+     "name": "children",
+     "required": false,
+     "kind": "node"
+    }
+   ]
+  },
+  {
+   "export": "Dialog",
+   "props": []
+  },
+  {
+   "export": "DialogTrigger",
+   "props": []
+  },
+  {
+   "export": "DialogClose",
+   "props": []
+  },
+  {
+   "export": "DialogPortal",
+   "props": []
+  },
+  {
+   "export": "DialogOverlay",
+   "props": []
+  },
+  {
+   "export": "DialogContent",
+   "props": [
+    {
+     "name": "hideClose",
+     "required": false,
+     "kind": "boolean",
+     "doc": "Hide the corner close button."
+    },
+    {
+     "name": "size",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "sm",
+      "md",
+      "lg",
+      "xl",
+      "full"
+     ]
+    },
+    {
+     "name": "side",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "center",
+      "right",
+      "left"
+     ]
+    }
+   ]
+  },
+  {
+   "export": "DialogTitle",
+   "props": []
+  },
+  {
+   "export": "DialogDescription",
+   "props": []
+  }
+ ],
+ "blocks/block-shell": [
+  {
+   "export": "BlockShell",
+   "props": [
+    {
+     "name": "spacing",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "none",
+      "sm",
+      "md",
+      "lg"
+     ],
+     "default": "\"lg\"",
+     "doc": "Vertical rhythm."
+    },
+    {
+     "name": "width",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "default",
+      "narrow",
+      "wide"
+     ],
+     "default": "\"default\"",
+     "doc": "Content max width."
+    },
+    {
+     "name": "tone",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "canvas",
+      "surface",
+      "subtle"
+     ],
+     "default": "\"canvas\""
+    },
+    {
+     "name": "as",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "div",
+      "footer",
+      "header",
+      "section"
+     ],
+     "default": "\"section\""
+    }
+   ]
+  },
+  {
+   "export": "SectionHeading",
+   "props": [
+    {
+     "name": "eyebrow",
+     "required": false,
+     "kind": "node"
+    },
+    {
+     "name": "title",
+     "required": true,
+     "kind": "node"
+    },
+    {
+     "name": "description",
+     "required": false,
+     "kind": "node"
+    },
+    {
+     "name": "align",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "center",
+      "start"
+     ],
+     "default": "\"start\""
+    },
+    {
+     "name": "level",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "1",
+      "2"
+     ],
+     "numeric": true,
+     "default": "2",
+     "doc": "Heading level for the title."
+    }
+   ]
+  },
+  {
+   "export": "Photo",
+   "props": [
+    {
+     "name": "frameClassName",
+     "required": false,
+     "kind": "string",
+     "doc": "Wrapper classes (size, radius, aspect ratio)."
+    }
+   ]
+  }
+ ],
+ "blocks/hero-editorial": [
+  {
+   "export": "HeroEditorial",
+   "props": [
+    {
+     "name": "eyebrow",
+     "required": false,
+     "kind": "node",
+     "default": "\"Halic Architecture · Istanbul\""
+    },
+    {
+     "name": "title",
+     "required": false,
+     "kind": "node",
+     "default": "(\n    <>\n      Buildings for people <em className=\"text-fg-muted\">who stay a while.</em>\n    </>\n  )"
+    },
+    {
+     "name": "description",
+     "required": false,
+     "kind": "node",
+     "default": "\"A twelve-person studio designing homes, small hotels and public rooms along the Bosphorus since 2014.\""
+    },
+    {
+     "name": "primaryAction",
+     "required": false,
+     "kind": "json",
+     "type": "{ label: string; href?: string | undefined; onClick?: (() => void) | undefine...",
+     "default": "{ label: \"See the work\", href: \"#\" }"
+    },
+    {
+     "name": "secondaryAction",
+     "required": false,
+     "kind": "json",
+     "type": "{ label: string; href?: string | undefined; onClick?: (() => void) | undefine...",
+     "default": "{ label: \"About the studio\", href: \"#\" }"
+    },
+    {
+     "name": "image",
+     "required": false,
+     "kind": "json",
+     "type": "{ src: string; alt: string; }",
+     "default": "{ src: \"https://picsum.photos/seed/halic-facade/1800/1000\", alt: \"A stone facade in late afternoon light\" }"
+    },
+    {
+     "name": "facts",
+     "required": false,
+     "kind": "json",
+     "type": "[label: string, value: string][]",
+     "default": "[\n    [\"Founded\", \"2014\"],\n    [\"Projects built\", \"38\"],\n    [\"Currently on site\", \"Kuzguncuk, Bebek\"],\n  ]",
+     "doc": "Small facts under the image, e.g. [[\"Founded\", \"2014\"]]."
+    }
+   ]
+  }
+ ],
+ "blocks/hero-split": [
+  {
+   "export": "HeroSplit",
+   "props": [
+    {
+     "name": "badge",
+     "required": false,
+     "kind": "node",
+     "default": "\"New · Recurring invoices\""
+    },
+    {
+     "name": "title",
+     "required": false,
+     "kind": "node",
+     "default": "\"Invoicing that keeps up with the work.\""
+    },
+    {
+     "name": "description",
+     "required": false,
+     "kind": "node",
+     "default": "\"Send an invoice in under a minute, chase late payments automatically and see what is owed at a glance. Built for small studios.\""
+    },
+    {
+     "name": "primaryAction",
+     "required": false,
+     "kind": "json",
+     "type": "{ label: string; href?: string | undefined; onClick?: (() => void) | undefine...",
+     "default": "{ label: \"Start free\", href: \"#\" }"
+    },
+    {
+     "name": "secondaryAction",
+     "required": false,
+     "kind": "json",
+     "type": "{ label: string; href?: string | undefined; onClick?: (() => void) | undefine...",
+     "default": "{ label: \"Book a walkthrough\", href: \"#\" }"
+    },
+    {
+     "name": "points",
+     "required": false,
+     "kind": "json",
+     "type": "string[]",
+     "default": "[\"No card needed\", \"Free for 3 clients\", \"Export any time\"]",
+     "doc": "Short reassurances under the buttons."
+    },
+    {
+     "name": "preview",
+     "required": false,
+     "kind": "node",
+     "doc": "Replaces the default product preview."
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/answers-not-dashboards-hero": [
+  {
+   "export": "AnswersNotDashboardsHero",
+   "props": [
+    {
+     "name": "headlineLine1",
+     "required": false,
+     "kind": "string",
+     "default": "'Answers, not'"
+    },
+    {
+     "name": "headlineLine2",
+     "required": false,
+     "kind": "string",
+     "default": "'dashboards.'"
+    },
+    {
+     "name": "description",
+     "required": false,
+     "kind": "string",
+     "default": "'Meridian reads your product data and surfaces the few decisions that matter — every morning, for every team.'"
+    },
+    {
+     "name": "primaryBtnText",
+     "required": false,
+     "kind": "string",
+     "default": "'Start free'"
+    },
+    {
+     "name": "secondaryBtnText",
+     "required": false,
+     "kind": "string",
+     "default": "'See a live board'"
+    },
+    {
+     "name": "trustedByText",
+     "required": false,
+     "kind": "string",
+     "default": "'TRUSTED BY DATA TEAMS AT'"
+    },
+    {
+     "name": "companies",
+     "required": false,
+     "kind": "json",
+     "type": "string[]",
+     "default": "['Halcyon', 'VERTEX', 'loopwork', 'Nimbus', 'FORMA', 'ordine']"
+    },
+    {
+     "name": "stats",
+     "required": false,
+     "kind": "json",
+     "type": "StatItem[]",
+     "default": "[\n    { value: '4.2B', label: 'EVENTS PROCESSED DAILY' },\n    { value: '38ms', label: 'MEDIAN QUERY TIME' },\n    { value: '99.99%', label: 'UPTIME LAST 12 MONTHS' },\n    { value: '3,100+', label: 'TEAMS ON MERIDIAN' },\n  ]"
+    },
+    {
+     "name": "onPrimaryClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "onSecondaryClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/braid-sdk-multiplayer-hero": [
+  {
+   "export": "BraidSdkMultiplayerHero",
+   "props": [
+    {
+     "name": "badge",
+     "required": false,
+     "kind": "string",
+     "default": "'BRAID SDK'"
+    },
+    {
+     "name": "headline",
+     "required": false,
+     "kind": "string",
+     "default": "'Multiplayer, minus the rewrite.'"
+    },
+    {
+     "name": "description",
+     "required": false,
+     "kind": "string",
+     "default": "'Drop Braid into your existing stack and ship presence, comments, and real-time sync in an afternoon. The state layer is already solved. You just render it.'"
+    },
+    {
+     "name": "primaryCtaText",
+     "required": false,
+     "kind": "string",
+     "default": "'Start building'"
+    },
+    {
+     "name": "secondaryCtaText",
+     "required": false,
+     "kind": "string",
+     "default": "'Read the docs'"
+    },
+    {
+     "name": "freeTierText",
+     "required": false,
+     "kind": "string",
+     "default": "'Free up to 1,000 monthly active users'"
+    },
+    {
+     "name": "liveCount",
+     "required": false,
+     "kind": "number",
+     "default": "3"
+    },
+    {
+     "name": "activities",
+     "required": false,
+     "kind": "json",
+     "type": "ActivityItem[]",
+     "default": "DEFAULT_ACTIVITIES"
+    },
+    {
+     "name": "features",
+     "required": false,
+     "kind": "json",
+     "type": "string[]",
+     "default": "DEFAULT_FEATURES"
+    },
+    {
+     "name": "onPrimaryClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "onSecondaryClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/build-your-future-ai-hero": [
+  {
+   "export": "BuildYourFutureAiHero",
+   "props": [
+    {
+     "name": "offerBadgeText",
+     "required": false,
+     "kind": "string",
+     "default": "'FREE FOR 30 DAYS — LIMITED OFFER'"
+    },
+    {
+     "name": "headline",
+     "required": false,
+     "kind": "string",
+     "default": "'Build your future'"
+    },
+    {
+     "name": "brandName",
+     "required": false,
+     "kind": "string",
+     "default": "'Acme'"
+    },
+    {
+     "name": "description",
+     "required": false,
+     "kind": "string",
+     "default": "'Acme is your personal AI Business Advisor. Monitor your metrics, forecasts, revenue and optimize your growth strategy—all in one place.'"
+    },
+    {
+     "name": "ctaText",
+     "required": false,
+     "kind": "string",
+     "default": "'GET STARTED'"
+    },
+    {
+     "name": "promptPlaceholder",
+     "required": false,
+     "kind": "string",
+     "default": "'Ask me anything...'"
+    },
+    {
+     "name": "footerCaption",
+     "required": false,
+     "kind": "string",
+     "default": "'Track everything. Ask anything.'"
+    },
+    {
+     "name": "onCtaClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "onPromptSubmit",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/calm-intelligence-halo-hero": [
+  {
+   "export": "CalmIntelligenceHaloHero",
+   "props": [
+    {
+     "name": "orbLabel",
+     "required": false,
+     "kind": "string",
+     "default": "'Halo Intelligence'"
+    },
+    {
+     "name": "headlineLine1",
+     "required": false,
+     "kind": "string",
+     "default": "'One calm intelligence'"
+    },
+    {
+     "name": "headlineLine2",
+     "required": false,
+     "kind": "string",
+     "default": "'across every tool.'"
+    },
+    {
+     "name": "description",
+     "required": false,
+     "kind": "string",
+     "default": "'Halo reads context from mail, docs, and tickets — then quietly preps the next step so nobody chases status again.'"
+    },
+    {
+     "name": "primaryBtnText",
+     "required": false,
+     "kind": "string",
+     "default": "'Try Halo today'"
+    },
+    {
+     "name": "secondaryBtnText",
+     "required": false,
+     "kind": "string",
+     "default": "'Watch it work'"
+    },
+    {
+     "name": "footnoteText",
+     "required": false,
+     "kind": "string",
+     "default": "'Free for teams of five • No credit card required'"
+    },
+    {
+     "name": "glowColor",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "purple",
+      "emerald",
+      "amber",
+      "cyan"
+     ],
+     "default": "'purple'"
+    },
+    {
+     "name": "onPrimaryClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "onSecondaryClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/command-palette-hero": [
+  {
+   "export": "CommandPaletteHero",
+   "props": [
+    {
+     "name": "badgeShortcut",
+     "required": false,
+     "kind": "string",
+     "default": "'⌘K'"
+    },
+    {
+     "name": "badgeText",
+     "required": false,
+     "kind": "string",
+     "default": "'Introducing AI actions'"
+    },
+    {
+     "name": "headlineLine1",
+     "required": false,
+     "kind": "string",
+     "default": "'Every tool you use,'"
+    },
+    {
+     "name": "headlineLine2",
+     "required": false,
+     "kind": "string",
+     "default": "'one keystroke away.'"
+    },
+    {
+     "name": "description",
+     "required": false,
+     "kind": "string",
+     "default": "'Waypoint indexes your docs, repos, people, and actions into a single command bar that answers before you finish typing.'"
+    },
+    {
+     "name": "initialSearchQuery",
+     "required": false,
+     "kind": "string",
+     "default": "'launch'"
+    },
+    {
+     "name": "onItemSelect",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/cosmic-cinematic-hero": [
+  {
+   "export": "CosmicCinematicHero",
+   "props": [
+    {
+     "name": "initialPresetId",
+     "required": false,
+     "kind": "string",
+     "default": "'mars-horizon'"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/curated-gallery-hero": [
+  {
+   "export": "CuratedGalleryHero",
+   "props": [
+    {
+     "name": "initialPresetId",
+     "required": false,
+     "kind": "string",
+     "default": "'classic-art'"
+    },
+    {
+     "name": "onStartGallery",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "onSeeExamples",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/dark-launch-hero": [
+  {
+   "export": "DarkLaunchHero",
+   "props": [
+    {
+     "name": "brandName",
+     "required": false,
+     "kind": "string",
+     "default": "'orbit'"
+    },
+    {
+     "name": "badgeLabel",
+     "required": false,
+     "kind": "string",
+     "default": "'New'"
+    },
+    {
+     "name": "badgeText",
+     "required": false,
+     "kind": "string",
+     "default": "'Introducing Orbit UI'"
+    },
+    {
+     "name": "headlineLine1",
+     "required": false,
+     "kind": "string",
+     "default": "'Production'"
+    },
+    {
+     "name": "headlineLine2",
+     "required": false,
+     "kind": "string",
+     "default": "'Ready Digital'"
+    },
+    {
+     "name": "headlineLine3",
+     "required": false,
+     "kind": "string",
+     "default": "'Marketing blocks'"
+    },
+    {
+     "name": "description",
+     "required": false,
+     "kind": "string",
+     "default": "'Error totam sit illum. Voluptas doloribus asperiores quaerat aperiam. Quidem harum omnis beatae ipsum soluta!'"
+    },
+    {
+     "name": "emailPlaceholder",
+     "required": false,
+     "kind": "string",
+     "default": "'Your mail address'"
+    },
+    {
+     "name": "ctaText",
+     "required": false,
+     "kind": "string",
+     "default": "'Get Started'"
+    },
+    {
+     "name": "bullets",
+     "required": false,
+     "kind": "json",
+     "type": "string[]",
+     "default": "['Faster', 'Modern', '100% Customizable']"
+    },
+    {
+     "name": "cards",
+     "required": false,
+     "kind": "json",
+     "type": "LaunchHeroCard[]",
+     "default": "DEFAULT_LAUNCH_CARDS"
+    },
+    {
+     "name": "onSubscribe",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/digital-vision-hero": [
+  {
+   "export": "DigitalVisionHero",
+   "props": [
+    {
+     "name": "badgeText",
+     "required": false,
+     "kind": "string",
+     "default": "'Design Collective'"
+    },
+    {
+     "name": "headlineLine1",
+     "required": false,
+     "kind": "string",
+     "default": "'Elevate Your'"
+    },
+    {
+     "name": "headlineLine2",
+     "required": false,
+     "kind": "string",
+     "default": "'Digital Vision'"
+    },
+    {
+     "name": "gradientWord1",
+     "required": false,
+     "kind": "string",
+     "default": "'Crafting'"
+    },
+    {
+     "name": "gradientWord2",
+     "required": false,
+     "kind": "string",
+     "default": "'Exceptional'"
+    },
+    {
+     "name": "gradientWord3",
+     "required": false,
+     "kind": "string",
+     "default": "'Websites'"
+    },
+    {
+     "name": "subtitle",
+     "required": false,
+     "kind": "string",
+     "default": "'Crafting exceptional digital experiences through innovative design and cutting-edge technology.'"
+    },
+    {
+     "name": "onExplore",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/dynamic-photo-slider-hero": [
+  {
+   "export": "DynamicPhotoSliderHero",
+   "props": [
+    {
+     "name": "slides",
+     "required": false,
+     "kind": "json",
+     "type": "PhotoSlide[]",
+     "default": "DEFAULT_HERO_SLIDES"
+    },
+    {
+     "name": "autoPlayInterval",
+     "required": false,
+     "kind": "number",
+     "default": "5000"
+    },
+    {
+     "name": "title",
+     "required": false,
+     "kind": "string",
+     "default": "'Sustainable Solutions for a Better Future'"
+    },
+    {
+     "name": "subtitle",
+     "required": false,
+     "kind": "string",
+     "default": "'Empowering businesses and communities to thrive in a low-carbon world through tailored clean energy solutions.'"
+    },
+    {
+     "name": "ctaText",
+     "required": false,
+     "kind": "string",
+     "default": "'Start a Project'"
+    },
+    {
+     "name": "onCtaClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/editorial-architectural-hero": [
+  {
+   "export": "EditorialArchitecturalHero",
+   "props": [
+    {
+     "name": "topLabel",
+     "required": false,
+     "kind": "string",
+     "default": "'Architecture, interiors, and spaces built to last'"
+    },
+    {
+     "name": "headline",
+     "required": false,
+     "kind": "string",
+     "default": "'Design-led homes for people who care how a place feels.'"
+    },
+    {
+     "name": "description",
+     "required": false,
+     "kind": "string",
+     "default": "'From first sketch to final detail, we shape residential projects that balance light, material, and daily life. Thoughtful planning, refined finishes, and a calm build process.'"
+    },
+    {
+     "name": "ctaText",
+     "required": false,
+     "kind": "string",
+     "default": "'Explore Projects'"
+    },
+    {
+     "name": "secondaryCtaText",
+     "required": false,
+     "kind": "string",
+     "default": "'Studio Philosophy'"
+    },
+    {
+     "name": "paintingStyle",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "alps-watercolor",
+      "tuscan-dusk",
+      "nordic-forest",
+      "japanese-mist"
+     ],
+     "default": "'alps-watercolor'"
+    },
+    {
+     "name": "onCtaClick",
+     "required": false,
+     "kind": "function"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/editorial-manifesto-header": [
+  {
+   "export": "EditorialManifestoHeader",
+   "props": [
+    {
+     "name": "tagline",
+     "required": false,
+     "kind": "string",
+     "default": "'I believe'"
+    },
+    {
+     "name": "taglineColor",
+     "required": false,
+     "kind": "string",
+     "default": "'text-[#EF4444]'"
+    },
+    {
+     "name": "accentColor",
+     "required": false,
+     "kind": "string",
+     "default": "'#EF4444'"
+    },
+    {
+     "name": "quoteLines",
+     "required": false,
+     "kind": "json",
+     "type": "{ line1Bold?: string | undefined; line1Light?: string | undefined; line2Norma...",
+     "default": "{\n    line1Bold: '\"Design should be',\n    line1Light: 'easy to',\n    line2Normal: 'understand',\n    line2Bold: 'because',\n    line2Light: 'simple',\n    line3Normal: 'ideas',\n    line3Bold: 'are quicker to',\n    line4Bold: 'grasp...\"',\n  }"
+    },
+    {
+     "name": "customQuoteText",
+     "required": false,
+     "kind": "string"
+    },
+    {
+     "name": "author",
+     "required": false,
+     "kind": "string"
+    },
+    {
+     "name": "role",
+     "required": false,
+     "kind": "string"
+    },
+    {
+     "name": "showBoundingBox",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "showDotGrid",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "showCornerHandles",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "onExplore",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "ctaText",
+     "required": false,
+     "kind": "string"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/explore-the-unknown-hero": [
+  {
+   "export": "ExploreTheUnknownHero",
+   "props": [
+    {
+     "name": "titleLine1",
+     "required": false,
+     "kind": "string",
+     "default": "'Explore the'"
+    },
+    {
+     "name": "titleLine2",
+     "required": false,
+     "kind": "string",
+     "default": "'unknown'"
+    },
+    {
+     "name": "subtitle",
+     "required": false,
+     "kind": "string",
+     "default": "'Your next adventure starts here.'"
+    },
+    {
+     "name": "scrollBadgeText",
+     "required": false,
+     "kind": "string",
+     "default": "'Scroll'"
+    },
+    {
+     "name": "appStoreText",
+     "required": false,
+     "kind": "string",
+     "default": "'Download on the'"
+    },
+    {
+     "name": "appStoreTitle",
+     "required": false,
+     "kind": "string",
+     "default": "'App Store'"
+    },
+    {
+     "name": "googlePlayText",
+     "required": false,
+     "kind": "string",
+     "default": "'GET IT ON'"
+    },
+    {
+     "name": "googlePlayTitle",
+     "required": false,
+     "kind": "string",
+     "default": "'Google Play'"
+    },
+    {
+     "name": "backgroundImageUrl",
+     "required": false,
+     "kind": "string"
+    },
+    {
+     "name": "showPhotoSwitcher",
+     "required": false,
+     "kind": "boolean",
+     "default": "false"
+    },
+    {
+     "name": "onAppStoreClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "onGooglePlayClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "onScrollClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/foreword-invite-hero": [
+  {
+   "export": "ForewordInviteHero",
+   "props": [
+    {
+     "name": "headline",
+     "required": false,
+     "kind": "string",
+     "default": "\"Say what you really think.\""
+    },
+    {
+     "name": "description",
+     "required": false,
+     "kind": "string",
+     "default": "\"Foreword pairs discerning reviewers with unreleased products. Preview what's next, say what you really think, and get paid for the feedback that shapes it.\""
+    },
+    {
+     "name": "ctaText",
+     "required": false,
+     "kind": "string",
+     "default": "'Request an invite'"
+    },
+    {
+     "name": "microcopy",
+     "required": false,
+     "kind": "string",
+     "default": "'Invites reviewed weekly · Panelists average $340/mo'"
+    },
+    {
+     "name": "onRequestInvite",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/hero-section": [
+  {
+   "export": "HeroSection",
+   "props": [
+    {
+     "name": "style",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "curated-gallery",
+      "cosmic-cinematic",
+      "digital-vision",
+      "editorial-architectural",
+      "perspective-corridor",
+      "saas-centered",
+      "split-product",
+      "developer-code",
+      "ecommerce-showcase"
+     ],
+     "default": "'saas-centered'"
+    },
+    {
+     "name": "onGetStarted",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "onWatchDemo",
+     "required": false,
+     "kind": "function"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/motion-like-water-hero": [
+  {
+   "export": "MotionLikeWaterHero",
+   "props": [
+    {
+     "name": "badgeText",
+     "required": false,
+     "kind": "string",
+     "default": "'Fluid, in real time'"
+    },
+    {
+     "name": "headlineLine1",
+     "required": false,
+     "kind": "string",
+     "default": "'Motion that feels'"
+    },
+    {
+     "name": "headlineLine2",
+     "required": false,
+     "kind": "string",
+     "default": "'like water.'"
+    },
+    {
+     "name": "description",
+     "required": false,
+     "kind": "string",
+     "default": "'Tide is a rendering engine for interfaces that breathe. Ship living surfaces that respond to every scroll, hover, and gesture — at sixty frames a second.'"
+    },
+    {
+     "name": "primaryBtnText",
+     "required": false,
+     "kind": "string",
+     "default": "'Explore the engine'"
+    },
+    {
+     "name": "secondaryBtnText",
+     "required": false,
+     "kind": "string",
+     "default": "'Watch the reel'"
+    },
+    {
+     "name": "activePresetId",
+     "required": false,
+     "kind": "string",
+     "default": "'deep-oceanic'"
+    },
+    {
+     "name": "onPrimaryClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "onSecondaryClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/northwind-serif-download-hero": [
+  {
+   "export": "NorthwindSerifDownloadHero",
+   "props": [
+    {
+     "name": "badge",
+     "required": false,
+     "kind": "string",
+     "default": "'NOW AVAILABLE: V2.0'"
+    },
+    {
+     "name": "headline",
+     "required": false,
+     "kind": "string",
+     "default": "'Download Northwind'"
+    },
+    {
+     "name": "subtitle",
+     "required": false,
+     "kind": "string",
+     "default": "'A calmer way to plan, track, and spend. Trusted by over 100,000 people.'"
+    },
+    {
+     "name": "ctaText",
+     "required": false,
+     "kind": "string",
+     "default": "'GET STARTED'"
+    },
+    {
+     "name": "accolades",
+     "required": false,
+     "kind": "json",
+     "type": "AccoladeItem[]",
+     "default": "DEFAULT_ACCOLADES"
+    },
+    {
+     "name": "onGetStarted",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/organic-harvest-hero": [
+  {
+   "export": "OrganicHarvestHero",
+   "props": [
+    {
+     "name": "badgeText",
+     "required": false,
+     "kind": "string",
+     "default": "'Discover'"
+    },
+    {
+     "name": "title",
+     "required": false,
+     "kind": "string",
+     "default": "'Freshness'"
+    },
+    {
+     "name": "titleAccent",
+     "required": false,
+     "kind": "string",
+     "default": "'#0D9488'"
+    },
+    {
+     "name": "description",
+     "required": false,
+     "kind": "string",
+     "default": "'Explore a vibrant harvest of organic, seasonal fruits and vegetables, bursting with flavors. Unveil a guaranteed selection of naturally delicious and nutritious premium produce sourced directly from local farms!'"
+    },
+    {
+     "name": "ctaText",
+     "required": false,
+     "kind": "string",
+     "default": "'Shop Now'"
+    },
+    {
+     "name": "theme",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "light",
+      "dark"
+     ],
+     "default": "'light'"
+    },
+    {
+     "name": "images",
+     "required": false,
+     "kind": "json",
+     "type": "{ topLeft: string; topRight: string; bottomLeft: string; bottomRight: string; }",
+     "default": "DEFAULT_HARVEST_IMAGES"
+    },
+    {
+     "name": "onCtaClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/perspective-corridor-hero": [
+  {
+   "export": "PerspectiveCorridorHero",
+   "props": [
+    {
+     "name": "headlineTop",
+     "required": false,
+     "kind": "string",
+     "default": "'Your work,'"
+    },
+    {
+     "name": "headlineBottom",
+     "required": false,
+     "kind": "string",
+     "default": "'front and centre.'"
+    },
+    {
+     "name": "subtitleTop",
+     "required": false,
+     "kind": "string",
+     "default": "'A hero that leads with the images instead of describing them.'"
+    },
+    {
+     "name": "subtitleBottom",
+     "required": false,
+     "kind": "string",
+     "default": "'Swap in your own and the corridor rebuilds around them.'"
+    },
+    {
+     "name": "cards",
+     "required": false,
+     "kind": "json",
+     "type": "CorridorCardItem[]",
+     "default": "CORRIDOR_CARDS"
+    },
+    {
+     "name": "autoplay",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/realtime-inference-hero": [
+  {
+   "export": "RealtimeInferenceHero",
+   "props": [
+    {
+     "name": "badgeText",
+     "required": false,
+     "kind": "string",
+     "default": "'Dynamics — Inference platform'"
+    },
+    {
+     "name": "headlineLine1",
+     "required": false,
+     "kind": "string",
+     "default": "'Models that think'"
+    },
+    {
+     "name": "headlineLine2",
+     "required": false,
+     "kind": "string",
+     "default": "'in real time.'"
+    },
+    {
+     "name": "description",
+     "required": false,
+     "kind": "string",
+     "default": "'Deploy, route, and scale inference across any model with a single endpoint. Sub-second responses, streamed from the edge, priced by the token.'"
+    },
+    {
+     "name": "primaryBtnText",
+     "required": false,
+     "kind": "string",
+     "default": "'Deploy a model'"
+    },
+    {
+     "name": "secondaryBtnText",
+     "required": false,
+     "kind": "string",
+     "default": "'View pricing'"
+    },
+    {
+     "name": "trustedByText",
+     "required": false,
+     "kind": "string",
+     "default": "'POWERING INFERENCE FOR'"
+    },
+    {
+     "name": "clients",
+     "required": false,
+     "kind": "json",
+     "type": "string[]",
+     "default": "['Northwind', 'Vala', 'Cortex', 'Odyssey', 'Lucent']"
+    },
+    {
+     "name": "onPrimaryClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "onSecondaryClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/warm-horizon-hero": [
+  {
+   "export": "WarmHorizonHero",
+   "props": [
+    {
+     "name": "bannerText",
+     "required": false,
+     "kind": "string",
+     "default": "'New version of Template is out! Read more →'"
+    },
+    {
+     "name": "headline",
+     "required": false,
+     "kind": "string",
+     "default": "'Give your big idea the website it deserves'"
+    },
+    {
+     "name": "subheadline",
+     "required": false,
+     "kind": "string",
+     "default": "'Landing page template with React, Tailwind CSS that you can copy/paste into your project.'"
+    },
+    {
+     "name": "ctaText",
+     "required": false,
+     "kind": "string",
+     "default": "'Get started'"
+    },
+    {
+     "name": "onCtaClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "blocks/heroes/work-smarter-ship-faster-hero": [
+  {
+   "export": "WorkSmarterShipFasterHero",
+   "props": [
+    {
+     "name": "headlineWhite",
+     "required": false,
+     "kind": "string",
+     "default": "'Work smarter.'"
+    },
+    {
+     "name": "headlineMuted",
+     "required": false,
+     "kind": "string",
+     "default": "'Ship faster.'"
+    },
+    {
+     "name": "description",
+     "required": false,
+     "kind": "string",
+     "default": "'The #1 project tool trusted by developers.'"
+    },
+    {
+     "name": "emailPlaceholder",
+     "required": false,
+     "kind": "string",
+     "default": "'Enter your email address'"
+    },
+    {
+     "name": "ctaButtonText",
+     "required": false,
+     "kind": "string",
+     "default": "'Get Started'"
+    },
+    {
+     "name": "imageUrl",
+     "required": false,
+     "kind": "string"
+    },
+    {
+     "name": "imageAlt",
+     "required": false,
+     "kind": "string",
+     "default": "'Developers working in modern office'"
+    },
+    {
+     "name": "showPhotoSwitcher",
+     "required": false,
+     "kind": "boolean",
+     "default": "false"
+    },
+    {
+     "name": "onEmailSubmit",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "dashboard/charts/kpi-stat-card": [
+  {
+   "export": "StatCard",
+   "props": [
+    {
+     "name": "data",
+     "required": true,
+     "kind": "json",
+     "type": "KPIItem"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string"
+    },
+    {
+     "name": "onCardClick",
+     "required": false,
+     "kind": "function"
+    },
+    {
+     "name": "showSparkline",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    }
+   ]
+  }
+ ],
+ "expressive/ascii-waves": [
+  {
+   "export": "AsciiWaves",
+   "props": [
+    {
+     "name": "charset",
+     "required": false,
+     "kind": "string",
+     "default": "\" .:-=+*#%@\"",
+     "doc": "Characters from lightest to densest."
+    },
+    {
+     "name": "tone",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "emerald",
+      "amber",
+      "cyan",
+      "silver",
+      "paper"
+     ],
+     "default": "\"silver\""
+    },
+    {
+     "name": "cell",
+     "required": false,
+     "kind": "number",
+     "default": "14",
+     "doc": "Distance between characters in CSS pixels."
+    },
+    {
+     "name": "speed",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "interactive",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    }
+   ]
+  }
+ ],
+ "expressive/aurora-background": [
+  {
+   "export": "AuroraBackground",
+   "props": [
+    {
+     "name": "colors",
+     "required": false,
+     "kind": "json",
+     "type": "[string, string, string]",
+     "default": "[\"#6d5dfc\", \"#ff7eb6\", \"#22d3ee\"]",
+     "doc": "Three blob colors."
+    },
+    {
+     "name": "base",
+     "required": false,
+     "kind": "string",
+     "default": "\"#0b0b14\"",
+     "doc": "Base color under the blobs."
+    },
+    {
+     "name": "blur",
+     "required": false,
+     "kind": "number",
+     "default": "80",
+     "doc": "Blur radius in pixels."
+    },
+    {
+     "name": "duration",
+     "required": false,
+     "kind": "number",
+     "default": "22",
+     "doc": "Seconds per drift cycle. Lower is faster."
+    },
+    {
+     "name": "grain",
+     "required": false,
+     "kind": "boolean",
+     "default": "true",
+     "doc": "Fine film grain over the top."
+    }
+   ]
+  }
+ ],
+ "expressive/backgrounds/ascii-tiles-background": [
+  {
+   "export": "AsciiTilesBackground",
+   "props": [
+    {
+     "name": "tileSize",
+     "required": false,
+     "kind": "number",
+     "default": "72"
+    },
+    {
+     "name": "aberration",
+     "required": false,
+     "kind": "boolean"
+    },
+    {
+     "name": "glowIntensity",
+     "required": false,
+     "kind": "number"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "speed",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "interactive",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "opacity",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "children",
+     "required": false,
+     "kind": "node"
+    }
+   ]
+  }
+ ],
+ "expressive/backgrounds/aurora-beam-background": [
+  {
+   "export": "AuroraBeamBackground",
+   "props": [
+    {
+     "name": "colors",
+     "required": false,
+     "kind": "json",
+     "type": "string[]"
+    },
+    {
+     "name": "beamCount",
+     "required": false,
+     "kind": "number",
+     "default": "5"
+    },
+    {
+     "name": "glowStrength",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "speed",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "interactive",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "opacity",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "children",
+     "required": false,
+     "kind": "node"
+    }
+   ]
+  }
+ ],
+ "expressive/backgrounds/chroma-waves-background": [
+  {
+   "export": "ChromaWavesBackground",
+   "props": [
+    {
+     "name": "waveCount",
+     "required": false,
+     "kind": "number",
+     "default": "6"
+    },
+    {
+     "name": "grainIntensity",
+     "required": false,
+     "kind": "number",
+     "default": "0.08"
+    },
+    {
+     "name": "chromaTone",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "silver",
+      "violet-silk",
+      "emerald-sheen",
+      "cyan-ice"
+     ],
+     "default": "'silver'"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "speed",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "interactive",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "opacity",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "children",
+     "required": false,
+     "kind": "node"
+    }
+   ]
+  }
+ ],
+ "expressive/backgrounds/gradient-texture-background": [
+  {
+   "export": "GradientTextureBackground",
+   "props": [
+    {
+     "name": "gradient",
+     "required": false,
+     "kind": "string",
+     "doc": "Any CSS background. With a generated theme: \"var(--gradient-kyoto-dusk)\"."
+    },
+    {
+     "name": "texture",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "none",
+      "hatching",
+      "flow-lines",
+      "film-grain",
+      "digits",
+      "ring-halftone",
+      "engraving",
+      "triangle-dots",
+      "led-matrix",
+      "hex-dots",
+      "fluted-glass",
+      "wave-lines",
+      "contour-bands",
+      "ascii",
+      "braille",
+      "mezzotint",
+      "diamond-dots",
+      "bayer-dither",
+      "pixel-dither",
+      "crt-scanlines",
+      "halftone"
+     ],
+     "default": "\"halftone\"",
+     "doc": "Texture drawn over the gradient."
+    },
+    {
+     "name": "drift",
+     "required": false,
+     "kind": "boolean",
+     "default": "true",
+     "doc": "Slow drift (or grain jitter) of the texture. Pauses off-screen and under reduced motion."
+    },
+    {
+     "name": "textureOpacity",
+     "required": false,
+     "kind": "number",
+     "default": "0.6",
+     "doc": "Texture strength, 0 to 1."
+    },
+    {
+     "name": "angle",
+     "required": false,
+     "kind": "number",
+     "default": "180",
+     "doc": "Gradient direction in degrees. Ignored when `gradient` is a full CSS value."
+    },
+    {
+     "name": "stops",
+     "required": false,
+     "kind": "json",
+     "type": "string[]",
+     "default": "[\"#0F1B3D\", \"#2B4C8C\", \"#7FA0C8\", \"#E8A070\", \"#E8641E\"]",
+     "doc": "Five stops; used when `gradient` is not given."
+    }
+   ]
+  }
+ ],
+ "expressive/backgrounds/minimal-dark-canvas-background": [
+  {
+   "export": "MinimalDarkCanvasBackground",
+   "props": [
+    {
+     "name": "tint",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "pure-black",
+      "charcoal",
+      "deep-navy",
+      "dark-slate"
+     ],
+     "default": "'charcoal'"
+    },
+    {
+     "name": "showNoise",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "showFlashlight",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "speed",
+     "required": false,
+     "kind": "number"
+    },
+    {
+     "name": "interactive",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "opacity",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "children",
+     "required": false,
+     "kind": "node"
+    }
+   ]
+  }
+ ],
+ "expressive/backgrounds/mosaic-background": [
+  {
+   "export": "MosaicBackground",
+   "props": [
+    {
+     "name": "pixelSize",
+     "required": false,
+     "kind": "number",
+     "default": "4"
+    },
+    {
+     "name": "columnWidth",
+     "required": false,
+     "kind": "number",
+     "default": "24"
+    },
+    {
+     "name": "colorMode",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "silver-chroma",
+      "bronze-amber",
+      "neon-cyan",
+      "monochrome"
+     ],
+     "default": "'silver-chroma'"
+    },
+    {
+     "name": "gridOpacity",
+     "required": false,
+     "kind": "number",
+     "default": "0.35"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "speed",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "interactive",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "opacity",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "children",
+     "required": false,
+     "kind": "node"
+    }
+   ]
+  }
+ ],
+ "expressive/backgrounds/pastel-sunset-mesh-background": [
+  {
+   "export": "PastelSunsetMeshBackground",
+   "props": [
+    {
+     "name": "leftColor",
+     "required": false,
+     "kind": "string",
+     "default": "'#dcfce7'"
+    },
+    {
+     "name": "middleColor",
+     "required": false,
+     "kind": "string",
+     "default": "'#fefce8'"
+    },
+    {
+     "name": "rightColor",
+     "required": false,
+     "kind": "string",
+     "default": "'#fed7aa'"
+    },
+    {
+     "name": "animated",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "flowSpeed",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "speed",
+     "required": false,
+     "kind": "number"
+    },
+    {
+     "name": "interactive",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "opacity",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "children",
+     "required": false,
+     "kind": "node"
+    }
+   ]
+  }
+ ],
+ "expressive/backgrounds/vortex-background": [
+  {
+   "export": "VortexBackground",
+   "props": [
+    {
+     "name": "ringCount",
+     "required": false,
+     "kind": "number",
+     "default": "36"
+    },
+    {
+     "name": "pointsPerRing",
+     "required": false,
+     "kind": "number",
+     "default": "72"
+    },
+    {
+     "name": "color",
+     "required": false,
+     "kind": "string",
+     "default": "'#ffffff'"
+    },
+    {
+     "name": "depth",
+     "required": false,
+     "kind": "number",
+     "default": "320"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "speed",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "interactive",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "opacity",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "children",
+     "required": false,
+     "kind": "node"
+    }
+   ]
+  }
+ ],
+ "expressive/backgrounds/warp-twister-background": [
+  {
+   "export": "WarpTwisterBackground",
+   "props": [
+    {
+     "name": "streakCount",
+     "required": false,
+     "kind": "number",
+     "default": "65"
+    },
+    {
+     "name": "twistStrength",
+     "required": false,
+     "kind": "number",
+     "default": "1.4"
+    },
+    {
+     "name": "coreColor",
+     "required": false,
+     "kind": "string",
+     "default": "'#3b0764'"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "speed",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "interactive",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "opacity",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "children",
+     "required": false,
+     "kind": "node"
+    }
+   ]
+  }
+ ],
+ "expressive/backgrounds/watercolor-background": [
+  {
+   "export": "WatercolorBackground",
+   "props": [
+    {
+     "name": "turbulence",
+     "required": false,
+     "kind": "number",
+     "default": "1.2"
+    },
+    {
+     "name": "contrast",
+     "required": false,
+     "kind": "number",
+     "default": "1.4"
+    },
+    {
+     "name": "inverted",
+     "required": false,
+     "kind": "boolean",
+     "default": "false"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "speed",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "interactive",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "opacity",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "children",
+     "required": false,
+     "kind": "node"
+    }
+   ]
+  }
+ ],
+ "expressive/circular-text": [
+  {
+   "export": "CircularText",
+   "props": [
+    {
+     "name": "text",
+     "required": true,
+     "kind": "string"
+    },
+    {
+     "name": "size",
+     "required": false,
+     "kind": "number",
+     "default": "160",
+     "doc": "Diameter in pixels."
+    },
+    {
+     "name": "duration",
+     "required": false,
+     "kind": "number",
+     "default": "20",
+     "doc": "Seconds per turn."
+    },
+    {
+     "name": "onHover",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "none",
+      "pause",
+      "speed-up",
+      "slow-down"
+     ],
+     "default": "\"speed-up\"",
+     "doc": "What hovering does."
+    },
+    {
+     "name": "center",
+     "required": false,
+     "kind": "node",
+     "doc": "Something in the middle, e.g. an icon or a logo."
+    },
+    {
+     "name": "fontSize",
+     "required": false,
+     "kind": "number",
+     "default": "13"
+    }
+   ]
+  }
+ ],
+ "expressive/dither-wave": [
+  {
+   "export": "DitherWave",
+   "props": [
+    {
+     "name": "palette",
+     "required": false,
+     "kind": "json",
+     "type": "\"violet\" | \"mono\" | \"electric\" | \"matrix\" | \"ink\" | [string, string, string, ...",
+     "default": "\"electric\""
+    },
+    {
+     "name": "pixelSize",
+     "required": false,
+     "kind": "number",
+     "default": "2",
+     "doc": "CSS pixels per dither pixel. Higher is chunkier and cheaper."
+    },
+    {
+     "name": "speed",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "interactive",
+     "required": false,
+     "kind": "boolean",
+     "default": "true",
+     "doc": "Ripples follow the pointer."
+    }
+   ]
+  }
+ ],
+ "expressive/gradient-text": [
+  {
+   "export": "GradientText",
+   "props": [
+    {
+     "name": "colors",
+     "required": false,
+     "kind": "json",
+     "type": "string[]",
+     "default": "[\"#5227ff\", \"#ff9ffc\", \"#b497cf\", \"#5227ff\"]"
+    },
+    {
+     "name": "duration",
+     "required": false,
+     "kind": "number",
+     "default": "8",
+     "doc": "Seconds per cycle."
+    },
+    {
+     "name": "yoyo",
+     "required": false,
+     "kind": "boolean",
+     "doc": "Swing back and forth instead of looping in one direction."
+    },
+    {
+     "name": "pauseOnHover",
+     "required": false,
+     "kind": "boolean",
+     "doc": "Pause while hovered."
+    },
+    {
+     "name": "border",
+     "required": false,
+     "kind": "boolean",
+     "doc": "Draws the same gradient as a thin pill border around the text."
+    },
+    {
+     "name": "as",
+     "required": false,
+     "kind": "json",
+     "type": "ElementType<any, keyof IntrinsicElements>",
+     "default": "\"span\""
+    }
+   ]
+  }
+ ],
+ "expressive/highlight-text": [
+  {
+   "export": "HighlightText",
+   "props": [
+    {
+     "name": "tone",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "violet",
+      "emerald",
+      "amber",
+      "cyan",
+      "ink"
+     ],
+     "default": "\"violet\""
+    },
+    {
+     "name": "reveal",
+     "required": false,
+     "kind": "boolean",
+     "default": "true",
+     "doc": "Reveal when scrolled into view (blur and sweep). Otherwise shown right away."
+    }
+   ]
+  }
+ ],
+ "expressive/mesh-gradient": [
+  {
+   "export": "MeshGradient",
+   "props": [
+    {
+     "name": "preset",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "pastel",
+      "sunset",
+      "midnight"
+     ],
+     "default": "\"pastel\""
+    },
+    {
+     "name": "stops",
+     "required": false,
+     "kind": "json",
+     "type": "[string, string, string, string]",
+     "doc": "Four colors placed in the corners; overrides the preset's stops."
+    },
+    {
+     "name": "base",
+     "required": false,
+     "kind": "string"
+    },
+    {
+     "name": "grid",
+     "required": false,
+     "kind": "number",
+     "default": "40",
+     "doc": "Grid cell size in pixels, or 0 for none."
+    }
+   ]
+  }
+ ],
+ "expressive/rotating-text": [
+  {
+   "export": "RotatingText",
+   "props": [
+    {
+     "name": "words",
+     "required": true,
+     "kind": "json",
+     "type": "string[]"
+    },
+    {
+     "name": "interval",
+     "required": false,
+     "kind": "number",
+     "default": "2400",
+     "doc": "Milliseconds each word stays."
+    },
+    {
+     "name": "stagger",
+     "required": false,
+     "kind": "number",
+     "default": "28",
+     "doc": "Delay between letters, in ms."
+    },
+    {
+     "name": "from",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "center",
+      "first",
+      "last"
+     ],
+     "default": "\"first\"",
+     "doc": "Which letter moves first."
+    },
+    {
+     "name": "wordClassName",
+     "required": false,
+     "kind": "string",
+     "doc": "Classes for the word box, e.g. a highlight pill."
+    }
+   ]
+  }
+ ],
+ "expressive/scroll-reveal-text": [
+  {
+   "export": "ScrollRevealText",
+   "props": [
+    {
+     "name": "text",
+     "required": true,
+     "kind": "string"
+    },
+    {
+     "name": "dim",
+     "required": false,
+     "kind": "number",
+     "default": "0.15",
+     "doc": "Opacity of words not yet reached."
+    },
+    {
+     "name": "blur",
+     "required": false,
+     "kind": "number",
+     "default": "4",
+     "doc": "Blur of words not yet reached, in pixels. 0 disables."
+    },
+    {
+     "name": "as",
+     "required": false,
+     "kind": "json",
+     "type": "ElementType<any, keyof IntrinsicElements>",
+     "default": "\"p\""
+    }
+   ]
+  }
+ ],
+ "expressive/skeletons/base-skeleton": [
+  {
+   "export": "Skeleton",
+   "props": [
+    {
+     "name": "width",
+     "required": false,
+     "kind": "json",
+     "type": "string | number"
+    },
+    {
+     "name": "height",
+     "required": false,
+     "kind": "json",
+     "type": "string | number"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "animate",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "none",
+      "pulse",
+      "shimmer"
+     ],
+     "default": "'shimmer'"
+    },
+    {
+     "name": "rounded",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "none",
+      "sm",
+      "md",
+      "lg",
+      "xl",
+      "full",
+      "2xl"
+     ],
+     "default": "'md'"
+    }
+   ]
+  },
+  {
+   "export": "SkeletonText",
+   "props": [
+    {
+     "name": "lines",
+     "required": false,
+     "kind": "number",
+     "default": "3"
+    },
+    {
+     "name": "gap",
+     "required": false,
+     "kind": "number",
+     "default": "2"
+    },
+    {
+     "name": "lastLineWidth",
+     "required": false,
+     "kind": "string",
+     "default": "'60%'"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "animate",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "none",
+      "pulse",
+      "shimmer"
+     ],
+     "default": "'shimmer'"
+    },
+    {
+     "name": "rounded",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "none",
+      "sm",
+      "md",
+      "lg",
+      "xl",
+      "full",
+      "2xl"
+     ]
+    }
+   ]
+  },
+  {
+   "export": "SkeletonCircle",
+   "props": [
+    {
+     "name": "size",
+     "required": false,
+     "kind": "json",
+     "type": "string | number",
+     "default": "40"
+    },
+    {
+     "name": "animate",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "pulse",
+      "shimmer"
+     ],
+     "default": "'shimmer'"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "expressive/skeletons/hero-skeletons": [
+  {
+   "export": "SaaSHeroSkeleton",
+   "props": [
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  },
+  {
+   "export": "EditorialHeroSkeleton",
+   "props": [
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  },
+  {
+   "export": "PerspectiveCorridorHeroSkeleton",
+   "props": [
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  },
+  {
+   "export": "SplitMediaHeroSkeleton",
+   "props": [
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  },
+  {
+   "export": "HeroSkeleton",
+   "props": [
+    {
+     "name": "variant",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "split",
+      "saas",
+      "editorial",
+      "perspective"
+     ],
+     "default": "'saas'"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    }
+   ]
+  }
+ ],
+ "expressive/spotlight-background": [
+  {
+   "export": "SpotlightBackground",
+   "props": [
+    {
+     "name": "color",
+     "required": false,
+     "kind": "string",
+     "default": "\"rgb(120 140 255 / 0.22)\"",
+     "doc": "Spotlight color."
+    },
+    {
+     "name": "size",
+     "required": false,
+     "kind": "number",
+     "default": "420",
+     "doc": "Spotlight radius in pixels."
+    },
+    {
+     "name": "grid",
+     "required": false,
+     "kind": "boolean",
+     "default": "true",
+     "doc": "Show the faint grid the light reveals."
+    },
+    {
+     "name": "base",
+     "required": false,
+     "kind": "string",
+     "default": "\"#07080c\""
+    }
+   ]
+  }
+ ],
+ "expressive/staggered-text": [
+  {
+   "export": "StaggeredText",
+   "props": [
+    {
+     "name": "text",
+     "required": true,
+     "kind": "string"
+    },
+    {
+     "name": "by",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "words",
+      "letters"
+     ],
+     "default": "\"words\"",
+     "doc": "Animate each word or each letter."
+    },
+    {
+     "name": "delay",
+     "required": false,
+     "kind": "number",
+     "default": "0.06",
+     "doc": "Seconds between pieces."
+    },
+    {
+     "name": "duration",
+     "required": false,
+     "kind": "number",
+     "default": "0.7",
+     "doc": "Seconds per piece."
+    },
+    {
+     "name": "blur",
+     "required": false,
+     "kind": "number",
+     "default": "10",
+     "doc": "Starting blur in pixels."
+    },
+    {
+     "name": "onView",
+     "required": false,
+     "kind": "boolean",
+     "default": "true",
+     "doc": "Start when scrolled into view instead of on mount."
+    },
+    {
+     "name": "as",
+     "required": false,
+     "kind": "json",
+     "type": "ElementType<any, keyof IntrinsicElements>",
+     "default": "\"p\""
+    }
+   ]
+  }
+ ],
+ "expressive/text/curved-looping-text-ribbon": [
+  {
+   "export": "CurvedLoopingTextRibbon",
+   "props": [
+    {
+     "name": "text",
+     "required": false,
+     "kind": "string",
+     "default": "'React ✦ Bits'"
+    },
+    {
+     "name": "shape",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "circle",
+      "line",
+      "wave",
+      "infinity",
+      "arch"
+     ],
+     "default": "'wave'"
+    },
+    {
+     "name": "path",
+     "required": false,
+     "kind": "string"
+    },
+    {
+     "name": "speed",
+     "required": false,
+     "kind": "number",
+     "default": "90"
+    },
+    {
+     "name": "direction",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "reverse",
+      "forward"
+     ],
+     "default": "'forward'"
+    },
+    {
+     "name": "separator",
+     "required": false,
+     "kind": "string",
+     "default": "'✦'"
+    },
+    {
+     "name": "curviness",
+     "required": false,
+     "kind": "number",
+     "default": "90"
+    },
+    {
+     "name": "fontSize",
+     "required": false,
+     "kind": "number",
+     "default": "46"
+    },
+    {
+     "name": "fontWeight",
+     "required": false,
+     "kind": "number",
+     "default": "800"
+    },
+    {
+     "name": "letterSpacing",
+     "required": false,
+     "kind": "number",
+     "default": "2"
+    },
+    {
+     "name": "uppercase",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "color",
+     "required": false,
+     "kind": "string"
+    },
+    {
+     "name": "ribbon",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "ribbonColor",
+     "required": false,
+     "kind": "string",
+     "default": "'#5227ff'"
+    },
+    {
+     "name": "ribbonWidth",
+     "required": false,
+     "kind": "number",
+     "default": "86"
+    },
+    {
+     "name": "pauseOnHover",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "style",
+     "required": false,
+     "kind": "json",
+     "type": "CSSProperties",
+     "default": "{}"
+    },
+    {
+     "name": "showStudioControls",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    }
+   ]
+  }
+ ],
+ "expressive/text/halftone-reveal": [
+  {
+   "export": "HalftoneReveal",
+   "props": [
+    {
+     "name": "src",
+     "required": false,
+     "kind": "string",
+     "default": "SAMPLE_IMAGE"
+    },
+    {
+     "name": "inkColor",
+     "required": false,
+     "kind": "string",
+     "default": "'#141414'"
+    },
+    {
+     "name": "paperColor",
+     "required": false,
+     "kind": "string",
+     "default": "'#fff7e6'"
+    },
+    {
+     "name": "mode",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "color",
+      "mono",
+      "duotone"
+     ],
+     "default": "'mono'"
+    },
+    {
+     "name": "dotShape",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "circle",
+      "line",
+      "square",
+      "diamond"
+     ],
+     "default": "'circle'"
+    },
+    {
+     "name": "dotDensity",
+     "required": false,
+     "kind": "number",
+     "default": "71"
+    },
+    {
+     "name": "dotSize",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "screenAngle",
+     "required": false,
+     "kind": "number",
+     "default": "45"
+    },
+    {
+     "name": "contrast",
+     "required": false,
+     "kind": "number",
+     "default": "1.15"
+    },
+    {
+     "name": "invert",
+     "required": false,
+     "kind": "boolean",
+     "default": "false"
+    },
+    {
+     "name": "revealRadius",
+     "required": false,
+     "kind": "number",
+     "default": "0.4"
+    },
+    {
+     "name": "loupeEdge",
+     "required": false,
+     "kind": "number",
+     "default": "0.8"
+    },
+    {
+     "name": "follow",
+     "required": false,
+     "kind": "number",
+     "default": "0.37"
+    },
+    {
+     "name": "idleReveal",
+     "required": false,
+     "kind": "number",
+     "default": "0"
+    },
+    {
+     "name": "trigger",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "off",
+      "hover",
+      "always"
+     ],
+     "default": "'hover'"
+    },
+    {
+     "name": "borderRadius",
+     "required": false,
+     "kind": "string",
+     "default": "'16px'"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "style",
+     "required": false,
+     "kind": "json",
+     "type": "CSSProperties",
+     "default": "{}"
+    },
+    {
+     "name": "showStudioControls",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    }
+   ]
+  }
+ ],
+ "expressive/text/media-masked-heading": [
+  {
+   "export": "MediaMaskedHeading",
+   "props": [
+    {
+     "name": "text",
+     "required": false,
+     "kind": "string",
+     "default": "'Designed in\\nthe details'"
+    },
+    {
+     "name": "tag",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "div",
+      "h2",
+      "h3",
+      "h1",
+      "h4"
+     ],
+     "default": "'h2'"
+    },
+    {
+     "name": "mediaType",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "video",
+      "image"
+     ],
+     "default": "'video'"
+    },
+    {
+     "name": "src",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "poster",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "fillScale",
+     "required": false,
+     "kind": "number",
+     "default": "1.25"
+    },
+    {
+     "name": "parallax",
+     "required": false,
+     "kind": "number",
+     "default": "26"
+    },
+    {
+     "name": "drift",
+     "required": false,
+     "kind": "number",
+     "default": "18"
+    },
+    {
+     "name": "brightness",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "saturation",
+     "required": false,
+     "kind": "number",
+     "default": "1"
+    },
+    {
+     "name": "grayscale",
+     "required": false,
+     "kind": "boolean",
+     "default": "false"
+    },
+    {
+     "name": "reveal",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "none",
+      "rise",
+      "wipe",
+      "fade"
+     ],
+     "default": "'rise'"
+    },
+    {
+     "name": "trigger",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "view",
+      "hover",
+      "mount"
+     ],
+     "default": "'mount'"
+    },
+    {
+     "name": "duration",
+     "required": false,
+     "kind": "number",
+     "default": "1.1"
+    },
+    {
+     "name": "stagger",
+     "required": false,
+     "kind": "number",
+     "default": "0.09"
+    },
+    {
+     "name": "align",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "center",
+      "right",
+      "left"
+     ],
+     "default": "'center'"
+    },
+    {
+     "name": "tracking",
+     "required": false,
+     "kind": "number",
+     "default": "-0.03"
+    },
+    {
+     "name": "lineHeight",
+     "required": false,
+     "kind": "number",
+     "default": "1.06"
+    },
+    {
+     "name": "textScale",
+     "required": false,
+     "kind": "number",
+     "default": "0.115"
+    },
+    {
+     "name": "weight",
+     "required": false,
+     "kind": "number",
+     "default": "700"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "style",
+     "required": false,
+     "kind": "json",
+     "type": "CSSProperties",
+     "default": "{}"
+    },
+    {
+     "name": "showStudioControls",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    }
+   ]
+  }
+ ],
+ "expressive/text/particle-text-canvas": [
+  {
+   "export": "ParticleTextCanvas",
+   "props": [
+    {
+     "name": "text",
+     "required": false,
+     "kind": "string",
+     "default": "'Future Interfaces'"
+    },
+    {
+     "name": "trigger",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "view",
+      "hover",
+      "mount"
+     ],
+     "default": "'mount'"
+    },
+    {
+     "name": "weight",
+     "required": false,
+     "kind": "number",
+     "default": "800"
+    },
+    {
+     "name": "color",
+     "required": false,
+     "kind": "string"
+    },
+    {
+     "name": "highlight",
+     "required": false,
+     "kind": "string"
+    },
+    {
+     "name": "particleSize",
+     "required": false,
+     "kind": "number",
+     "default": "2.2"
+    },
+    {
+     "name": "density",
+     "required": false,
+     "kind": "number",
+     "default": "4"
+    },
+    {
+     "name": "scatter",
+     "required": false,
+     "kind": "number",
+     "default": "190"
+    },
+    {
+     "name": "gather",
+     "required": false,
+     "kind": "number",
+     "default": "1600"
+    },
+    {
+     "name": "stagger",
+     "required": false,
+     "kind": "number",
+     "default": "420"
+    },
+    {
+     "name": "repelStrength",
+     "required": false,
+     "kind": "number",
+     "default": "42"
+    },
+    {
+     "name": "repelRadius",
+     "required": false,
+     "kind": "number",
+     "default": "120"
+    },
+    {
+     "name": "idleDrift",
+     "required": false,
+     "kind": "number",
+     "default": "0.8"
+    },
+    {
+     "name": "glow",
+     "required": false,
+     "kind": "boolean",
+     "default": "false"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "style",
+     "required": false,
+     "kind": "json",
+     "type": "CSSProperties",
+     "default": "{}"
+    },
+    {
+     "name": "showStudioControls",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    }
+   ]
+  }
+ ],
+ "expressive/text/split-headline": [
+  {
+   "export": "SplitHeadline",
+   "props": [
+    {
+     "name": "text",
+     "required": false,
+     "kind": "string",
+     "default": "\"Design it once, use it everywhere\""
+    },
+    {
+     "name": "by",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "words",
+      "lines"
+     ],
+     "default": "\"words\"",
+     "doc": "Split into words (≤ 10 words) or lines (use \"\\n\" in `text`)."
+    },
+    {
+     "name": "step",
+     "required": false,
+     "kind": "number",
+     "default": "70",
+     "doc": "Milliseconds between pieces. Marketing: 60–120."
+    },
+    {
+     "name": "startAt",
+     "required": false,
+     "kind": "number",
+     "default": "0",
+     "doc": "Delay before the first piece, in ms. Keep ≤ 150 so the headline paints early."
+    },
+    {
+     "name": "as",
+     "required": false,
+     "kind": "enum",
+     "options": [
+      "h2",
+      "p",
+      "h1"
+     ],
+     "default": "\"h1\""
+    }
+   ]
+  },
+  {
+   "export": "HeroRise",
+   "props": [
+    {
+     "name": "delay",
+     "required": false,
+     "kind": "number",
+     "default": "240",
+     "doc": "Start time in ms, usually after the headline's last piece starts."
+    }
+   ]
+  }
+ ],
+ "expressive/text/variable-font-hover-text": [
+  {
+   "export": "VariableFontHoverText",
+   "props": [
+    {
+     "name": "text",
+     "required": false,
+     "kind": "string",
+     "default": "'Hello!'"
+    },
+    {
+     "name": "textColor",
+     "required": false,
+     "kind": "string"
+    },
+    {
+     "name": "strokeColor",
+     "required": false,
+     "kind": "string",
+     "default": "'#5227ff'"
+    },
+    {
+     "name": "enableFlex",
+     "required": false,
+     "kind": "boolean",
+     "default": "false"
+    },
+    {
+     "name": "enableAlpha",
+     "required": false,
+     "kind": "boolean",
+     "default": "false"
+    },
+    {
+     "name": "enableStroke",
+     "required": false,
+     "kind": "boolean",
+     "default": "false"
+    },
+    {
+     "name": "enableWidth",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "enableWeight",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "enableItalic",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    },
+    {
+     "name": "className",
+     "required": false,
+     "kind": "string",
+     "default": "''"
+    },
+    {
+     "name": "style",
+     "required": false,
+     "kind": "json",
+     "type": "CSSProperties",
+     "default": "{}"
+    },
+    {
+     "name": "showStudioControls",
+     "required": false,
+     "kind": "boolean",
+     "default": "true"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Defterdar</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,sans-serif;background:#0a0a14;color:#fff}
+nav{display:flex;justify-content:space-between;padding:20px 60px;width:1200px;margin:0 auto}
+nav .logo{font-weight:900;font-size:24px;background:linear-gradient(90deg,#8b5cf6,#3b82f6);-webkit-background-clip:text;color:transparent}
+nav ul{display:flex;gap:32px;list-style:none}
+nav a{color:#94a3b8;text-decoration:none}
+.hero{text-align:center;padding:120px 20px;position:relative;overflow:hidden}
+.blob{position:absolute;width:600px;height:600px;border-radius:50%;filter:blur(120px);opacity:.5;animation:float 6s ease-in-out infinite}
+.b1{background:#8b5cf6;top:-200px;left:-100px}.b2{background:#3b82f6;bottom:-300px;right:-100px}
+@keyframes float{50%{transform:translateY(-40px) scale(1.1)}}
+.badge{display:inline-block;padding:8px 16px;border:1px solid rgba(139,92,246,.5);border-radius:999px;font-size:13px;background:rgba(139,92,246,.15);margin-bottom:24px;position:relative}
+h1{font-size:84px;font-weight:900;line-height:1.05;position:relative;width:1000px;margin:0 auto}
+h1 span{background:linear-gradient(90deg,#a78bfa,#60a5fa,#34d399);-webkit-background-clip:text;color:transparent}
+.hero p{font-size:20px;color:#64748b;max-width:640px;margin:24px auto 40px;position:relative}
+.btns a{display:inline-block;padding:16px 32px;border-radius:999px;text-decoration:none;color:#fff;margin:0 8px;position:relative;transition:all .3s}
+.btns a:hover{transform:scale(1.08);box-shadow:0 0 40px #8b5cf6}
+.p{background:linear-gradient(90deg,#8b5cf6,#3b82f6)}.s{border:1px solid #334155}
+.stats{display:flex;justify-content:center;gap:80px;margin-top:80px;position:relative}
+.stats b{font-size:48px;display:block}.stats span{color:#64748b}
+</style>
+</head>
+<body>
+<nav><div class="logo">Defterdar</div><ul><li><a href="#ozellikler">Özellikler</a></li><li><a href="#fiyat">Fiyat</a></li><li><a href="/giris">Giriş</a></li></ul></nav>
+<section class="hero">
+<div class="blob b1"></div><div class="blob b2"></div>
+<div class="badge">✨ Yeni: Yapay Zeka Destekli Muhasebe</div>
+<h1>Finansal Geleceğinizi <span>Yeniden Tanımlayın</span></h1>
+<p>Yeni nesil, akıllı ve kusursuz muhasebe deneyimi ile işletmenizin potansiyelini açığa çıkarın.</p>
+<div class="btns"><a class="p" href="/kayit">🚀 Hemen Başla →</a><a class="s" href="#demo">Demo İzle</a></div>
+<div class="stats"><div><b>50.000+</b><span>Mutlu Müşteri</span></div><div><b>%99.9</b><span>Çalışma Süresi</span></div><div><b>4.9/5</b><span>Kullanıcı Puanı</span></div></div>
+</section>
+</body>
+</html>

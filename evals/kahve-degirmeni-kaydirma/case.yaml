@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: kahve-degirmeni-kaydirma
+expected_outcome: |
+  Kaydirdikca degirmen anlasilir bicimde parcalarina ayrilir; bilgiler dogru; telefonda ve azaltilmis harekette de okunur.

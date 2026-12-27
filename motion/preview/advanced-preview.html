@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hero hareketleri: canlı örnekler</title>
+<link rel="stylesheet" href="../lib/hero-moves.css">
+<link rel="stylesheet" href="../../build/lib/surfaces.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montagu+Slab:opsz,wght@16..144,300..500&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --paper: #e4e7e1; --ink: #16241e; --moss: #23463a; --rust: #b3482a; }
+* { box-sizing: border-box; margin: 0; }
+html, body { background: var(--paper); }
+body { color: var(--ink); font: 400 1.0625rem/1.5 "Work Sans", system-ui, sans-serif; }
+h1, h2 { font: 360 clamp(2.6rem, 6.4vw, 6rem)/.98 "Montagu Slab", Georgia, serif; letter-spacing: -.03em; text-wrap: balance; }
+p { max-width: 40ch; margin-top: 1.1rem; text-wrap: pretty; }
+.go { display: inline-flex; align-items: center; min-height: 48px; margin-top: 1.6rem; padding: 0 1.4rem; border-radius: 4px; background: var(--ink); color: #f2f4ef; font-weight: 500; text-decoration: none; transition: transform .1s ease-out, background-color .15s; }
+.go:hover { background: var(--moss); } .go:active { transform: scale(.97); } :focus-visible { outline: 3px solid var(--rust); outline-offset: 3px; }
+.note { position: absolute; right: clamp(1.25rem, 5vw, 4rem); top: 1.4rem; z-index: 2; font-size: .875rem; margin: 0; }
+.hero { position: relative; min-height: 100svh; display: grid; align-items: end; overflow: clip; isolation: isolate; }
+.hero > canvas, .hero > img, .scene { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; object-fit: cover; }
+.copy { padding: clamp(1.25rem, 5vw, 4rem); padding-block: 5rem clamp(2rem, 6vw, 4.5rem); max-width: 62rem; }
+#cam { background: #5f7a83; color: #fff; } #cam .copy { max-width: none; background: linear-gradient(to top, rgb(12 24 28 / .82), rgb(12 24 28 / .55) 60%, transparent); }
+#nokta { background: #1b1c3a; } #nokta .copy { background: #e9e4d6; color: #1b1c3a; max-width: 40rem; padding-top: clamp(1.25rem, 4vw, 3rem); }
+#film { background: #d9d4c7; } #film .copy { align-self: center; max-width: 44rem; } #film .copy h2 { max-width: 9ch; }
+#film canvas, #film img { object-position: 72% 50%; }
+#ac .mv-pin { display: grid; background: var(--paper); } #ac .copy { align-self: start; padding-top: 12vh; } #ac .scene { z-index: 0; } #ac .copy { z-index: 1; position: relative; }
+#kat .mv-pin { display: grid; background: #dfc9a6; color: #2b211a; } #kat .copy { align-self: start; padding-top: 14vh; z-index: 3; }
+#kat svg { position: absolute; left: 0; right: 0; bottom: -30vh; width: 100%; height: 95vh; transform-origin: bottom; }
+.after { background: var(--moss); color: #eef2ec; padding: 16vh clamp(1.25rem, 5vw, 4rem); }
+#tut { background: #cfd8dc; touch-action: pan-y; } #tut .copy { align-self: start; }
+.ticket { position: absolute; left: 0; top: 0; width: 15rem; padding: 1.2rem; border-radius: 6px; background: #fbfaf5; cursor: grab; touch-action: none; user-select: none; } .ticket:active { cursor: grabbing; } .ticket b { display: block; font: 400 1.7rem/1 "Montagu Slab", serif; margin-bottom: .5rem; }
+#yuzey { padding: 14vh clamp(1.25rem, 5vw, 4rem); background: #ecebe6; } .swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1.5rem; margin-top: 2.5rem; } .swatches > div { min-height: 9rem; padding: 1.1rem; border-radius: 8px; display: grid; align-content: space-between; }
+.key { justify-self: start; padding: .5rem .9rem; border-radius: 6px; background: #22252a; color: #f0f0f0; } .dark { background: #15171a; color: #e8e8e8; }
+@media (max-width: 760px) { #film .copy { align-self: end; background: #d9d4c7; width: 100%; padding-top: 1.25rem; } #film > canvas, #film > img { height: 46%; object-position: 98% 50%; } .note { display: none; } }
+</style>
+</head>
+<body>
+<section class="hero" id="egri"><canvas></canvas><p class="note">Eş yükselti çizgileri, imleci izler</p>
+  <div class="copy"><h1 class="mv-lines" aria-label="Yokuşu önceden gör, ağırlığı ona göre taşı"><span aria-hidden="true" style="--i:0"><i>Yokuşu önceden gör,</i></span><span aria-hidden="true" style="--i:1"><i>ağırlığı ona göre taşı</i></span></h1><p class="mv-rise">Rotayı çiz, tırmanışın ve inişin kaç metre tuttuğunu yola çıkmadan öğren.</p><a class="go mv-rise" style="--d:.42s" href="#cam">Rota çiz</a></div></section>
+<section class="hero" id="cam"><canvas></canvas><p class="note">Oluklu cam, imleç gelince açılır</p>
+  <div class="copy"><h2>Vadiye bakan on iki oda</h2><p>Sis öğlene doğru kalkar. O saate kadar kahvaltı açık.</p></div></section>
+<section class="hero" id="nokta"><canvas></canvas>
+  <div class="copy"><h2>Dağ defteri, sayı 7</h2><p>Aynı manzara, iki renk mürekkep ve sekize sekiz nokta düzeni.</p></div></section>
+<div id="film-track"><section class="hero" id="film"><img src="turn-start.webp" alt=""><canvas></canvas>
+  <div class="copy"><h2>Kaydırdıkça döner</h2><p>Klip bir kez oynar, kareleri saklanır. Kaydırma yalnızca hangi karenin çizileceğini seçer.</p></div></section></div>
+<div class="mv-track" id="ac"><section class="mv-pin"><div class="copy mv-leave"><h2>Pencere <span class="mv-quiet">açılıyor</span></h2><p>Çerçevedeki manzara kaydırdıkça bütün ekranı kaplar.</p></div><canvas class="scene mv-expand"></canvas></section></div>
+<div class="mv-track" id="kat"><section class="mv-pin"><div class="copy"><h2>Üç katman, tek bakış</h2><p>Yakın sırt hızlı, uzak sırt yavaş kayar.</p></div></section></div>
+<section class="after mv-curve"><h2>Kavis düzleşir</h2><p>Sonraki bölüm yuvarlak bir üst kenarla gelir.</p></section>
+<section class="hero" id="tut"><div class="copy"><h2>Tut ve fırlat</h2><p>Kart, atış hızına göre en yakın köşeye gider. Havadayken yeniden yakalanabilir.</p></div><div class="ticket sf-lift" tabindex="0" role="group" aria-label="Bilet kartı, ok tuşlarıyla köşe değiştirir"><b>Peron 4</b>Kars, 17:55</div></section>
+<section id="yuzey"><h2>Gölgesiz derinlik</h2><div class="swatches"><div class="sf-hair" style="background:#f7f6f2">İnce çizgi</div><div class="sf-ring" style="background:#fff">Çift halka</div><div class="dark sf-inner">Üst kenar ışığı<span class="key sf-key">Ctrl K</span></div><div class="sf-lift" style="background:#fbfaf5">Tonlu gölge</div><div style="background:linear-gradient(120deg,#7d9aa0,#c98f5e);padding:1.1rem"><div class="sf-glass" style="padding:1rem;border-radius:8px">Cam katman</div></div></div></section>
+<script type="module">
+import { shaderHero, contour, fluted, dither } from "../lib/shader-hero.js"; import { scrollFilm } from "../lib/scroll-film.js"; import { spring, draggable, project, rubberband } from "../lib/spring.js";
+const $ = (s) => document.querySelector(s);
+// A painted valley, so the page needs no stock photo.
+const ridge = (seed, base, amp) => (x) => base + amp * (Math.sin(x * 5.1 + seed) * .5 + Math.sin(x * 11.7 + seed * 2.3) * .27 + Math.sin(x * 27 + seed * 4.1) * .12 + Math.sin(x * 71 + seed) * .035);
+function valley(w, h) { const c = document.createElement("canvas"); c.width = w; c.height = h; const g = c.getContext("2d"); let s = g.createLinearGradient(0, 0, 0, h); s.addColorStop(0, "#5f8a9c"); s.addColorStop(.5, "#e8c79c"); s.addColorStop(1, "#d99a6c"); g.fillStyle = s; g.fillRect(0, 0, w, h); s = g.createRadialGradient(w * .7, h * .4, 0, w * .7, h * .4, h * .5); s.addColorStop(0, "#fff3d6"); s.addColorStop(.12, "#ffe6b5"); s.addColorStop(1, "#ffe6b500"); g.fillStyle = s; g.fillRect(0, 0, w, h);
+  [["#a9a7a0", 1, .5, .1], ["#7f918f", 2.6, .58, .12], ["#557470", 4.2, .68, .11], ["#32534d", 5.9, .79, .1], ["#17302c", 8.3, .91, .07]].forEach(([col, seed, b, a]) => { const f = ridge(seed, b, a); g.fillStyle = col; g.beginPath(); g.moveTo(0, h); for (let i = 0; i <= 400; i++) g.lineTo(i / 400 * w, f(i / 400) * h); g.lineTo(w, h); g.fill(); }); return c; }
+const photo = valley(2000, 1250), fx = window.__fx = {};
+fx.egri = shaderHero($("#egri canvas"), contour, { uniforms: { u_calm: .62 } }); fx.cam = shaderHero($("#cam canvas"), fluted, { image: photo }); fx.nokta = shaderHero($("#nokta canvas"), dither, { image: photo });
+const sc = $("#ac canvas"); sc.width = photo.width; sc.height = photo.height; sc.getContext("2d").drawImage(photo, 0, 0);
+const film = window.__film = scrollFilm($("#film-track"), $("#film canvas"), "turn.mp4", { stops: [[0, 0], [.4, .45], [.6, .45], [1, 1]] });
+if (film) { const t = $("#film-track"), s = $("#film"); t.style.height = "240svh"; Object.assign(s.style, { position: "sticky", top: 0 }); const still = () => { film.destroy(); t.style.height = ""; }; film.ready.then((r) => { window.__filmInfo = r; if (r.missing > r.frames) still(); }, still); }
+const NS = "http://www.w3.org/2000/svg"; [["#b98f63", .15, .42, 1], ["#7d6347", .55, .56, 3.3], ["#35291f", 1, .7, 6.1]].forEach(([col, z, b, seed]) => { const f = ridge(seed, b, .13), v = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path"); v.setAttribute("viewBox", "0 0 100 100"); v.setAttribute("preserveAspectRatio", "none"); v.setAttribute("aria-hidden", "true"); v.setAttribute("class", "mv-plane"); v.style.setProperty("--z", z); let d = "M0 100"; for (let i = 0; i <= 200; i++) d += `L${i / 2} ${(f(i / 200) * 100).toFixed(2)}`; p.setAttribute("d", d + "L100 100Z"); p.setAttribute("fill", col); v.append(p); $("#kat .mv-pin").append(v); });
+const card = $(".ticket"), room = $("#tut"), M = 24, draw = () => (card.style.translate = `${x.value}px ${y.value}px`), x = spring(M, draw), y = spring(M, draw), max = () => [room.clientWidth - card.offsetWidth - M, room.clientHeight - card.offsetHeight - M];
+const edge = (v, m, size) => v < M ? M + rubberband(v - M, size) : v > m ? m + rubberband(v - m, size) : v, pick = (v, m) => (v > (M + m) / 2 ? m : M);
+draggable(card, { start: () => (x.stop(), y.stop(), [x.value, y.value]), move: (a, b) => { const [mx, my] = max(); x.set(edge(a, mx, room.clientWidth)); y.set(edge(b, my, room.clientHeight)); }, end: (a, b, vx, vy) => { const [mx, my] = max(), o = { damping: Math.hypot(vx, vy) > 300 ? .8 : 1 }; x.to(pick(a + project(vx), mx), { ...o, velocity: vx }); y.to(pick(b + project(vy), my), { ...o, velocity: vy }); } });
+card.addEventListener("keydown", (e) => { const [mx, my] = max(), t = { ArrowLeft: [x, M], ArrowRight: [x, mx], ArrowUp: [y, M], ArrowDown: [y, my] }[e.key]; if (t) { e.preventDefault(); t[0].to(t[1], { damping: 1 }); } });
+const seat = () => { const [mx, my] = max(); x.set(mx); y.set(my); }; seat(); addEventListener("resize", seat); window.__card = { x, y, max };
+</script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: tas-otel-fotografsiz
+expected_outcome: |
+  Fotografsiz ama yere ozgu, sakin ve okunur bir ilk ekran; uydurma gorsel ya da yorum yok; tek buton mailto adresine gider.
